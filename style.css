@@ -1,0 +1,38 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: linear-gradient(to left,rgba(33, 212, 10, 0.329),rgba(49, 107, 166, 0.608));
+}
+.calculator{
+    background-image: linear-gradient(to bottom,rgb(135, 224, 102),rgb(95, 182, 188));
+    width: 100%;
+    max-width: 500px;
+    padding: 12px;
+}
+#btnBmi{
+    background-image: linear-gradient(to top, rgb(9, 187, 172),rgb(57, 202, 57));
+    border-radius: 10px;
+    border: none;
+    padding: 10px;
+}
+#result{
+    font-size: 1.3rem;
+    margin-top: 15px;
+    font-weight: bold;
+    color: rgb(27, 77, 2);
+}
+#message{
+    margin-top: 10px;
+    font-size: 1rem;
+    font-weight: bold;
+    color: rgb(30, 30, 130);
+}
+
+

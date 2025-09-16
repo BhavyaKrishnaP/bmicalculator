@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BMI Calculator</title>
+    <link rel="stylesheet" href="./style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+</head>
+
+<body>
+    <div class="calculator rounded-4 m-5">
+        <h2 class="text-center p-5 fw-bold">BMI Calculator</h2>
+        <form id="bmiForm">
+            <div class="m-4">
+                <p class="text-center fs-5 fw-bold">Age</p>
+                <input type="number" id="age" class="form-control" placeholder="Enter Your Age" required min="1"
+                    max="120">
+            </div>
+            <!-- Gender Field -->
+            <div class="d-flex justify-content-center align-items-center gap-5">
+                <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="radio" name="gender" id="male" value="Male" required>
+                    <label class="form-check-label fw-bold" for="male">Male</label>
+                </div>
+                <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="radio" name="gender" id="female" value="Female" required>
+                    <label class="form-check-label fw-bold" for="female">Female</label>
+                </div>
+            </div>
+            <!-- Height Weight -->
+                <div class="m-4">
+                    <label for="height" class="form-label mt-4 ms-5 fw-bold">Height (cm)</label>
+                    <input type="number" id="height" class="form-control" placeholder="Enter Your Height" required min="50" max="300">
+                </div>
+                <div class="m-4">
+                    <label for="weight" class="form-label mt-4 ms-5 fw-bold">Weight (kg)</label>
+                    <input type="number" id="weight" class="form-control" placeholder="Enter Your Weight" required min="1" max="500">
+                </div>
+            <!-- BUTTON -->
+                <div class="d-flex justify-content-center">
+                    <button onclick="bmiCheck()" id="btnBmi" type="button" class="btn p-2 mb-3">
+                        <span class="text-dark fw-bold">Calculate BMI</span></button>
+                </div>
+        </form>
+        <div id="result" class="text-center"></div>
+        <div id="message" class="text-center"></div>
+    </div>
+</body>
+<!-- JS -->
+<script src="./main.js"></script>
+
+</html>
