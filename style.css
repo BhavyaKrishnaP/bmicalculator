@@ -1,38 +1,132 @@
 *{
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+    margin:0px;
+    padding:0px;
+    box-sizing:border-box;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
 }
+
 body{
-    height: 100vh;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    background-image: linear-gradient(to left,rgba(33, 212, 10, 0.329),rgba(49, 107, 166, 0.608));
+    height:100vh;
+    background: url("https://img.freepik.com/free-photo/border-from-fresh-fruits_23-2147931473.jpg?semt=ais_hybrid&w=740&q=80") no-repeat center center/cover;
+    display:flex;
+    justify-content:center;
+    align-items:center;
 }
-.calculator{
-    background-image: linear-gradient(to bottom,rgb(135, 224, 102),rgb(95, 182, 188));
-    width: 100%;
-    max-width: 500px;
-    padding: 12px;
+
+.overlay{
+    width:100%;
+    height:100%;
+    background: rgba(0, 0, 0, 0.232);
+    display:flex;
+    justify-content:center;
+    align-items:center;
 }
-#btnBmi{
-    background-image: linear-gradient(to top, rgb(9, 187, 172),rgb(57, 202, 57));
-    border-radius: 10px;
-    border: none;
-    padding: 10px;
+
+.calculator-card{
+    width:100%;
+    max-width:420px;
+    padding:30px;
+    border-radius:20px;
+    background: rgba(148, 47, 47, 0.164);
+    backdrop-filter: blur(15px);
+    box-shadow: 0 8px 32px rgba(177, 7, 7, 0.463);
+    color:white;
 }
+
+.title{
+    text-align:center;
+    margin-bottom:20px;
+    font-weight:bold;
+    color: rgba(219, 222, 10, 0.845);
+}
+
+.form-control{
+    background: rgba(255,255,255,0.2);
+    border:none;
+    color:white;
+}
+
+.form-control::placeholder{
+    color:white;
+}
+
+.form-control:focus{
+    background: rgba(255,255,255,0.3);
+    color:white;
+    box-shadow:none;
+}
+
+.btn-calc{
+    background: linear-gradient(45deg,#da3814c6,#d3a519b1);
+    border:none;
+    padding:12px;
+    border-radius:12px;
+    font-weight:bold;
+    color:white;
+    transition:0.3s;
+    box-shadow:0 5px 32px rgba(203, 21, 21, 0.544);
+}
+
+.btn-calc:hover{
+    transform:scale(1.05);
+}
+
 #result{
-    font-size: 1.3rem;
-    margin-top: 15px;
-    font-weight: bold;
-    color: rgb(27, 77, 2);
+    font-size:1.4rem;
+    font-weight:bold;
 }
+
 #message{
-    margin-top: 10px;
-    font-size: 1rem;
-    font-weight: bold;
-    color: rgb(30, 30, 130);
+    margin-top:10px;
+    font-size:1rem;
 }
 
+.bmi-scale{
+    width: 100%;
+}
 
+.scale-bar{
+    position: relative;
+    height: 12px;
+    border-radius: 10px;
+    background: linear-gradient(to right,#3498db 0%,
+        #3498db 25%,
+        #28de74 25%,
+        #10b253 50%,
+        #f1c40f 50%,
+        #d3ad13 75%,
+        #e74c3c 75%,
+        #e71f09 100%);
+}
+
+.indicator{
+    position: absolute;
+    top: -5px;
+    width: 18px;
+    height: 18px;
+    background: white;
+    border-radius: 50%;
+    transition: 0.4s ease;
+    transform:translateX(-50%);
+    transition:0.6s ease;
+    box-shadow:0 0 10px rgba(255,255,255,0.7);
+}
+
+.scale-labels{
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.9rem;
+    margin-top: 6px;
+}
+
+/* Animation */
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
